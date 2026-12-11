@@ -9,7 +9,7 @@ import json
 import urllib.request
 
 UPSTREAM = "https://raw.githubusercontent.com/Knoks1111/TwitchPlusK/main/update.json"
-SOURCE_URL = "https://raw.githubusercontent.com/h4rz/stremio-sidestore-source/main/twitch.json"
+SOURCE_URL = "https://raw.githubusercontent.com/h4rz/sidestore-sources/main/twitch.json"
 
 
 def main():
@@ -22,7 +22,7 @@ def main():
     if not isinstance(source.get("version"), int):
         source.pop("version", None)
     source["sourceURL"] = SOURCE_URL
-    source["identifier"] = "io.github.h4rz.twitchplusk-mirror"
+    source["identifier"] = "io.github.h4rz.sidestore-sources.twitch"
 
     with open("twitch.json", "w") as f:
         json.dump(source, f, indent=2)

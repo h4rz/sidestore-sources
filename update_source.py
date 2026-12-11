@@ -10,7 +10,7 @@ import urllib.request
 
 OFFICIAL_SOURCE = "https://dl.strem.io/apple/altstore/source.json"
 IPA_URL = "https://dl.strem.io/apple/{version}b{build}/ios/stremio_iOS.ipa"
-SOURCE_URL = "https://raw.githubusercontent.com/h4rz/stremio-sidestore-source/main/source.json"
+SOURCE_URL = "https://raw.githubusercontent.com/h4rz/sidestore-sources/main/stremio.json"
 MAX_VERSIONS = 5
 
 
@@ -44,14 +44,14 @@ def main():
             break
 
     if not versions:
-        raise SystemExit("No official IPAs found; leaving source.json unchanged.")
+        raise SystemExit("No official IPAs found; leaving stremio.json unchanged.")
 
     app = {k: v for k, v in app.items() if k != "marketplaceID"}
     app["versions"] = versions
 
     source = {
         "name": "Stremio (official IPA)",
-        "identifier": "io.github.h4rz.stremio-sidestore-source",
+        "identifier": "io.github.h4rz.sidestore-sources.stremio",
         "sourceURL": SOURCE_URL,
         "subtitle": official.get("subtitle", ""),
         "description": "Stremio's official iOS app from dl.strem.io, repackaged as a SideStore source. Not affiliated with Stremio.",
@@ -62,7 +62,7 @@ def main():
         "news": [],
     }
 
-    with open("source.json", "w") as f:
+    with open("stremio.json", "w") as f:
         json.dump(source, f, indent=2)
         f.write("\n")
     print(f"Wrote {len(versions)} versions, latest {versions[0]['version']} ({versions[0]['buildVersion']})")

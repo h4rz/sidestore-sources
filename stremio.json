@@ -1,7 +1,7 @@
 {
   "name": "Stremio (official IPA)",
-  "identifier": "io.github.h4rz.stremio-sidestore-source",
-  "sourceURL": "https://raw.githubusercontent.com/h4rz/stremio-sidestore-source/main/source.json",
+  "identifier": "io.github.h4rz.sidestore-sources.stremio",
+  "sourceURL": "https://raw.githubusercontent.com/h4rz/sidestore-sources/main/stremio.json",
   "subtitle": "Freedom to stream.",
   "description": "Stremio's official iOS app from dl.strem.io, repackaged as a SideStore source. Not affiliated with Stremio.",
   "iconURL": "https://i.imgur.com/ykZuH0r.png",

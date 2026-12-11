@@ -1,21 +1,21 @@
-# Stremio source for SideStore
+# SideStore sources
 
-A SideStore / AltStore Classic source for Stremio's official iOS app.
+My SideStore / AltStore Classic sources. A GitHub Action refreshes them every 6 hours.
 
-Stremio's own source only works in AltStore PAL. This repo copies its app info and points each version at the matching official IPA on `dl.strem.io`. Nothing is rehosted or modified. A GitHub Action checks for new versions every 6 hours.
+Add either URL in SideStore → Sources → +.
 
-Add this URL in SideStore → Sources → +:
+## Stremio
 
 ```
-https://raw.githubusercontent.com/h4rz/stremio-sidestore-source/main/source.json
+https://raw.githubusercontent.com/h4rz/sidestore-sources/main/stremio.json
 ```
 
-Not affiliated with Stremio.
+Stremio's own source only works in AltStore PAL. This one copies its app info and points each version at the matching official IPA on `dl.strem.io`. Nothing is rehosted or modified. Not affiliated with Stremio.
 
 ## Twitch (TwitchPlusK)
 
-`twitch.json` mirrors the [TwitchPlusK](https://github.com/Knoks1111/TwitchPlusK) source with one fix: its top-level `version` is a string, which SideStore rejects. Downloads still point to TwitchPlusK's own GitHub releases.
+```
+https://raw.githubusercontent.com/h4rz/sidestore-sources/main/twitch.json
+```
 
-```
-https://raw.githubusercontent.com/h4rz/stremio-sidestore-source/main/twitch.json
-```
+Mirrors the [TwitchPlusK](https://github.com/Knoks1111/TwitchPlusK) source with one fix: its top-level `version` is a string, which SideStore rejects. Downloads still point to TwitchPlusK's own GitHub releases.

@@ -1,7 +1,7 @@
 {
   "name": "TwitchPlusK",
-  "identifier": "io.github.h4rz.twitchplusk-mirror",
-  "sourceURL": "https://raw.githubusercontent.com/h4rz/stremio-sidestore-source/main/twitch.json",
+  "identifier": "io.github.h4rz.sidestore-sources.twitch",
+  "sourceURL": "https://raw.githubusercontent.com/h4rz/sidestore-sources/main/twitch.json",
   "website": "https://github.com/Knoks1111/TwitchPlusK",
   "iconURL": "https://raw.githubusercontent.com/Knoks1111/TwitchPlusK/main/Assets/twitchplusk-icon.webp",
   "tintColor": "9146FF",
