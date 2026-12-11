@@ -11,3 +11,11 @@ https://raw.githubusercontent.com/h4rz/stremio-sidestore-source/main/source.json
 ```
 
 Not affiliated with Stremio.
+
+## Twitch (TwitchPlusK)
+
+`twitch.json` mirrors the [TwitchPlusK](https://github.com/Knoks1111/TwitchPlusK) source with one fix: its top-level `version` is a string, which SideStore rejects. Downloads still point to TwitchPlusK's own GitHub releases.
+
+```
+https://raw.githubusercontent.com/h4rz/stremio-sidestore-source/main/twitch.json
+```
